@@ -22,7 +22,7 @@ proshippers, RP, idk just don't be shitty.
 </p>
 
 <p align="center">
-  <img width="328" height="328" alt="ezgif-89ad6bc2f116ed95" src="https://github.com/user-attachments/assets/0727296f-7d09-45df-8dfb-f394f6053796" />
+ <img width="736" height="414" alt="image" src="https://github.com/user-attachments/assets/5159fdc7-0501-435a-9edf-3267342d3646" />
 </p>
 <p align="center">
 " me? the Antichrist? keep Talking dirty to me. "</p>
@@ -40,7 +40,7 @@ whisper me or add my disc: abcv
 
 
 <p align="center">
-<img width="800" height="450" alt="ezgif-4eca747ef6f0f265" src="https://github.com/user-attachments/assets/93f7d0b6-871d-43e6-b710-fa41f51074e7" />
+<img width="735" height="710" alt="image" src="https://github.com/user-attachments/assets/9c6ffaac-54ee-4cdb-bb24-0bd890a5dda5" />
   </p>
 
 <!--
