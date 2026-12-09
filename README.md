@@ -2,7 +2,7 @@
 <h3 align="center"> any prns </h3>
 
 <p align="center">
-<img width="650" height="366" alt="image" src="https://github.com/user-attachments/assets/53ae42de-2ee9-4378-84d2-319ae028ef0f" />
+<img width="1200" height="675" alt="image" src="https://github.com/user-attachments/assets/934fa1cd-0626-432e-baaa-e3eed6480b70" />
   </p>
 <p align="center">
 " What decisions have you made in life to end up straddlin' your way down into hell? "</p>
@@ -24,6 +24,9 @@ proshippers, RP, idk just don't be shitty.
 <p align="center">
   <img width="328" height="328" alt="ezgif-89ad6bc2f116ed95" src="https://github.com/user-attachments/assets/0727296f-7d09-45df-8dfb-f394f6053796" />
 </p>
+<p align="center">
+" me? the Antichrist? keep Talking dirty to me. "</p>
+
 
 <h3 align="center"> FANDOMS </h3>
 <p align="center"> 
