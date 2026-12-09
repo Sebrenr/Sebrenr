@@ -5,7 +5,7 @@
 <img width="650" height="366" alt="image" src="https://github.com/user-attachments/assets/53ae42de-2ee9-4378-84d2-319ae028ef0f" />
   </p>
 <p align="center">
-" Simply lovely! "</p>
+" What decisions have you made in life to end up straddlin' your way down into hell? "</p>
 
 <h3 align="center"> BYI </h3>
 <p align="center"> 
