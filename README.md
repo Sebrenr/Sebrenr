@@ -5,7 +5,7 @@
 <img width="1200" height="675" alt="image" src="https://github.com/user-attachments/assets/934fa1cd-0626-432e-baaa-e3eed6480b70" />
   </p>
 <p align="center">
-" What decisions have you made in life to end up straddlin' your way down into hell? "</p>
+" What decisions have you made in life to end up straddlin' your way down into hell ? "</p>
 
 <h3 align="center"> BYI </h3>
 <p align="center"> 
@@ -25,7 +25,7 @@ proshippers, RP, idk just don't be shitty.
  <img width="736" height="414" alt="image" src="https://github.com/user-attachments/assets/5159fdc7-0501-435a-9edf-3267342d3646" />
 </p>
 <p align="center">
-" me? the Antichrist? keep Talking dirty to me. "</p>
+" me, the Antichrist? keep Talking dirty to me. "</p>
 
 
 <h3 align="center"> FANDOMS </h3>
